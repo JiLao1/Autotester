@@ -14,7 +14,7 @@
 
 ## 📦 快速开始 / Quick Start
 
-1. 前往 [Releases 页面]([Release Autotester · JiLao1/Autotester](https://github.com/JiLao1/Autotester/releases/tag/v1.0.0)) 下载最新的 `.zip` 压缩包。
+1. 前往 Releases 页面 下载最新的 `.zip` 压缩包。
 2. 解压后，双击 `auto_tester.exe` 即可。🎉
 
 ## 🕹️ 使用指南 / Usage
